@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Profile Avatar Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f1f5" />
+      <stop offset="100%" stop-color="#d2e4ec" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)" />
+  <circle cx="120" cy="92" r="42" fill="#7a8288" opacity="0.55" />
+  <path d="M44 218c8-44 38-68 76-68s68 24 76 68" fill="#7a8288" opacity="0.55" />
+</svg>
